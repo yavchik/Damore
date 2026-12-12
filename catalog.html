@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — D’AMORE Moment for me</title>
+  <meta name="description" content="Каталог D’AMORE: холодна реконструкція волосся у п’ять кроків — шампунь, ліпідна маска, дифризер, молочко та термозахист.">
+  <meta name="theme-color" content="#F5F2ED">
+  <link rel="icon" href="assets/img/damore-logo-badge.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body data-page="catalog">
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+  <div data-header></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <ol class="breadcrumbs reveal" aria-label="Хлібні крихти"><li><a href="index.html">Головна</a></li><li aria-current="page">Каталог</li></ol>
+        <div class="page-hero__row">
+          <div>
+            <p class="eyebrow eyebrow--line reveal">Каталог D’AMORE</p>
+            <h1 class="h1 reveal" style="--d:60ms"><span>Обери свій</span><span class="accent brush">момент.</span></h1>
+          </div>
+          <p class="lead reveal" style="--d:120ms">Професійний догляд за волоссям для домашнього ритуалу. Почни з колекції Moment for me — п’ять кроків холодної реконструкції.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" aria-label="Категорії та товари">
+      <div class="cat-tiles reveal" role="group" aria-label="Категорії каталогу" data-cats></div>
+
+      <div class="catalog-bar">
+        <div><h2 data-cat-title>Холодна реконструкція</h2><span data-cat-count></span></div>
+        <label class="sort"><span>Сортувати:</span>
+          <select data-sort aria-label="Сортування товарів">
+            <option value="step">За кроком ритуалу</option>
+            <option value="az">За назвою А–Я</option>
+            <option value="za">За назвою Я–А</option>
+          </select>
+        </label>
+      </div>
+
+      <div data-products aria-live="polite"></div>
+    </section>
+
+    <section class="section--tight" style="margin-top:clamp(64px,8vw,120px)">
+      <div class="container">
+        <div class="subscribe reveal">
+          <div>
+            <h2 class="h2" style="font-size:clamp(30px,3.4vw,48px)"><span>Нові категорії</span><span style="color:var(--mark)">вже незабаром.</span></h2>
+            <p>Домашній догляд, догляд за тілом, аксесуари та подарункові сертифікати. Залиш пошту — повідомимо першою.</p>
+          </div>
+          <form data-subscribe novalidate>
+            <label class="visually-hidden" for="sub-email">Електронна пошта</label>
+            <input id="sub-email" type="email" placeholder="Твоя пошта" autocomplete="email" required>
+            <button class="btn btn--light" type="submit">Повідомити мене</button>
+          </form>
+          <p class="form-msg" data-subscribe-msg aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-footer></div>
+
+  <script src="js/data.js?v=3"></script>
+  <script src="js/layout.js?v=3"></script>
+  <script src="js/catalog.js?v=3"></script>
+</body>
+</html>
