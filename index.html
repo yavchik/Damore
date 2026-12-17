@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@300;400;500;600&display=swap">
   <link rel="preload" as="image" href="assets/video/hero-desktop.webp" media="(min-width: 761px)">
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main">Перейти до змісту</a>
@@ -206,17 +206,69 @@
       </div>
     </section>
 
-    <!-- ============ 9. МІЖ НАМИ (відеомозаїка) ============ -->
+    <!-- ============ 9. МІЖ НАМИ (відеоісторія: лабораторія → колекція → ритуал) ============ -->
     <section class="section mosaic" aria-labelledby="mosaic-title">
-      <div class="container mosaic__head">
-        <p class="eyebrow reveal">D’AMORE / у русі</p>
-        <h2 class="h2 reveal" id="mosaic-title" style="--d:60ms">Між нами, про догляд</h2>
-        <p class="reveal" style="--d:120ms">Від лабораторії до твоєї полиці. Натисни на відео, щоб роздивитися ближче.</p>
-      </div>
-      <div class="mosaic__rail" data-mosaic></div>
-      <div class="container mosaic__cta">
-        <a class="btn btn--dark" href="https://www.instagram.com/the_trend.studio_ls/" target="_blank" rel="noopener noreferrer">Більше в Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
-        <a class="btn btn--outline" href="mission.html">Наша історія</a>
+      <div class="container">
+        <div class="mosaic__head">
+          <div>
+            <p class="eyebrow eyebrow--line reveal">D’AMORE / у русі</p>
+            <h2 class="h2 reveal" id="mosaic-title" style="--d:60ms"><span>Між нами,</span><span class="accent">про догляд.</span></h2>
+          </div>
+          <div class="mosaic__intro">
+            <p class="reveal" style="--d:120ms">Шлях кожного флакона — від лабораторії до твоєї полиці — у п’яти коротких відео. Натисни на будь-яке, щоб переглянути зі звуком і на весь екран.</p>
+            <ol class="mosaic__path reveal" style="--d:180ms" aria-label="Етапи історії">
+              <li><b>01</b>Лабораторія</li>
+              <li><b>02</b>Колекція</li>
+              <li><b>03</b>Твій ритуал</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="mosaic__grid">
+        <button class="reel reel--l1 reveal" type="button" style="--d:0ms" data-video="assets/video/lab-1.mp4" aria-label="Відкрити відео: Процес створення догляду">
+          <video muted loop playsinline preload="none" poster="assets/video/lab-1.webp" data-src="assets/video/lab-1.mp4"></video>
+          <span class="reel__step"><b>01</b>Лабораторія</span>
+          <span class="reel__dur">0:07</span>
+          <span class="reel__foot"><i class="reel__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i><span>Процес створення догляду</span></span>
+        </button>
+        <button class="reel reel--l2 reveal" type="button" style="--d:80ms" data-video="assets/video/lab-2.mp4" aria-label="Відкрити відео: За лаштунками лабораторії">
+          <video muted loop playsinline preload="none" poster="assets/video/lab-2.webp" data-src="assets/video/lab-2.mp4"></video>
+          <span class="reel__step"><b>01</b>Лабораторія</span>
+          <span class="reel__dur">0:05</span>
+          <span class="reel__foot"><i class="reel__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i><span>За лаштунками лабораторії</span></span>
+        </button>
+        <button class="reel reel--big reveal" type="button" style="--d:160ms" data-video="assets/video/hero-desktop.mp4" aria-label="Відкрити відео: Колекція Moment for me">
+          <video muted loop playsinline preload="none" poster="assets/video/hero-desktop.webp" data-src="assets/video/hero-desktop.mp4" style="object-position:80% 50%"></video>
+          <span class="reel__step"><b>02</b>Колекція</span>
+          <span class="reel__dur">0:10</span>
+          <span class="reel__foot"><i class="reel__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i><span>Колекція Moment for me</span></span>
+        </button>
+        <button class="reel reel--r reveal" type="button" style="--d:240ms" data-video="assets/video/hero-mobile.mp4" aria-label="Відкрити відео: Твій момент удома">
+          <video muted loop playsinline preload="none" poster="assets/video/hero-mobile.webp" data-src="assets/video/hero-mobile.mp4"></video>
+          <span class="reel__step"><b>03</b>Твій ритуал</span>
+          <span class="reel__dur">0:08</span>
+          <span class="reel__foot"><i class="reel__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i><span>Твій момент удома</span></span>
+        </button>
+          <figure class="mosaic__quote reveal" style="--d:80ms">
+            <svg class="mosaic__heart" viewBox="0 0 24 22" aria-hidden="true"><path fill="currentColor" d="M12 21.4 10.3 19.9C4.2 14.4 0 10.6 0 6 0 2.6 2.6 0 6 0c1.9 0 3.8.9 5 2.3C13.2.9 15.1 0 17 0c3.4 0 6 2.6 6 6 0 4.6-4.2 8.4-10.3 13.9z"/></svg>
+            <blockquote>Кожен флакон — частина великої історії.</blockquote>
+            <figcaption>D’AMORE Moment for me</figcaption>
+          </figure>
+        <button class="reel reel--cin reveal" type="button" style="--d:160ms" data-video="assets/video/cinematic.mp4" aria-label="Відкрити відео: Деталі кожного флакона">
+          <video muted loop playsinline preload="none" poster="assets/video/cinematic.webp" data-src="assets/video/cinematic.mp4"></video>
+          <span class="reel__step"><b>02</b>Колекція</span>
+          <span class="reel__dur">0:05</span>
+          <span class="reel__foot"><i class="reel__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i><span>Деталі кожного флакона</span></span>
+        </button>
+          <div class="mosaic__insta reveal" style="--d:240ms">
+            <p class="mosaic__insta-tag">Instagram</p>
+            <p class="mosaic__insta-title">Більше моментів — у нашому Instagram.</p>
+            <div class="mosaic__insta-actions">
+              <a class="btn btn--sm" href="https://www.instagram.com/the_trend.studio_ls/" target="_blank" rel="noopener noreferrer">Перейти в Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+              <a class="link-line link-line--light" href="mission.html">Наша історія</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -253,8 +305,8 @@
     <video controls playsinline loop></video>
   </dialog>
 
-  <script src="js/data.js?v=5"></script>
-  <script src="js/layout.js?v=5"></script>
-  <script src="js/home.js?v=5"></script>
+  <script src="js/data.js?v=7"></script>
+  <script src="js/layout.js?v=7"></script>
+  <script src="js/home.js?v=7"></script>
 </body>
 </html>

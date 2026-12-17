@@ -330,35 +330,16 @@
     DM.observeReveals(list);
   })();
 
-  /* ---------- 8. Відеомозаїка ---------- */
+  /* ---------- 8. Відеоісторія: кожне відео один раз, грає лише у видимій області ---------- */
   (function mosaic() {
-    const rail = $("[data-mosaic]");
-    if (!rail) return;
-    const videos = [
-      { src: "assets/video/lab-1.mp4", poster: "assets/video/lab-1.webp", label: "Процес створення догляду" },
-      { src: "assets/video/hero-mobile.mp4", poster: "assets/video/hero-mobile.webp", label: "Колекція Moment for me" },
-      { src: "assets/video/lab-2.mp4", poster: "assets/video/lab-2.webp", label: "За лаштунками лабораторії" },
-      { src: "assets/video/cinematic.mp4", poster: "assets/video/cinematic.webp", label: "Деталі D’AMORE" },
-      { src: "assets/video/hero-desktop.mp4", poster: "assets/video/hero-desktop.webp", label: "Крок 1 — шампунь", pos: "88% 50%" },
-      { src: "assets/video/lab-1.mp4", poster: "assets/video/lab-1.webp", label: "Текстури та деталі" }
-    ];
-    const deco = [["c1", ""], ["c3 word", "Для себе"], ["c2", ""], ["c4 word", "Не потім"], ["c5", ""], ["c3", ""], ["c2 word", "Moment"], ["c1", ""], ["c4", ""], ["c5 word", "for me"], ["c3", ""], ["c2", ""]];
-    const col = (v, i, clone) => `<div class="mosaic__col" ${clone ? 'aria-hidden="true"' : ""}>
-        <div class="tile tile--deco ${deco[(i * 2) % deco.length][0]}">${deco[(i * 2) % deco.length][1]}</div>
-        <button class="tile tile--video" type="button" data-video="${v.src}" ${clone ? 'tabindex="-1"' : ""} aria-label="Відкрити відео: ${esc(v.label)}">
-          <video muted loop playsinline preload="none" poster="${v.poster}" data-src="${v.src}" ${v.pos ? `style="object-position:${v.pos}"` : ""}></video>
-          <span class="tile__play"><i>${I.play}</i>${esc(v.label)}</span>
-        </button>
-        <div class="tile tile--deco ${deco[(i * 2 + 1) % deco.length][0]}">${deco[(i * 2 + 1) % deco.length][1]}</div>
-      </div>`;
-    rail.innerHTML = videos.map((v, i) => col(v, i)).join("") + videos.map((v, i) => col(v, i, true)).join("");
-    if (DM.reduced()) return;
+    const reels = $$(".mosaic .reel video");
+    if (!reels.length || DM.reduced()) return;
     const io = new IntersectionObserver(entries => entries.forEach(en => {
       const v = en.target;
       if (en.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); }
       else v.pause();
-    }), { rootMargin: "0px 100px" });
-    $$("video", rail).forEach(v => io.observe(v));
+    }), { rootMargin: "120px 0px", threshold: 0.15 });
+    reels.forEach(v => io.observe(v));
   })();
 
   /* ---------- Перегляд відео у діалозі ---------- */
