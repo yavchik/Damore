@@ -365,10 +365,14 @@ ul, ol { padding: 0; list-style: none; }
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(90deg, rgba(245, 242, 237, .62) 0%, rgba(245, 242, 237, .3) 38%, rgba(245, 242, 237, 0) 62%);
 }
-.hero__content { position: relative; z-index: 1; padding-block: clamp(48px, 9vh, 110px); }
+.hero__content { position: relative; z-index: 1; padding-block: clamp(32px, 7vh, 110px); }
 .hero__copy { max-width: 600px; }
-.hero__copy > * + * { margin-top: 26px; }
-.hero__copy .display { margin-top: 22px; }
+.hero__copy > * + * { margin-top: clamp(14px, 2.6vh, 26px); }
+.hero__copy .display { margin-top: clamp(12px, 2.2vh, 22px); }
+@media (min-width: 761px) {
+  .hero__copy .display { font-size: clamp(48px, min(6.4vw, 11.5svh), 100px); }
+  .hero__copy .display span { white-space: nowrap; }
+}
 .hero__copy .lead { color: #4D4037; max-width: 46ch; }
 .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px 30px; }
 .hero__foot { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #4D4037; }
